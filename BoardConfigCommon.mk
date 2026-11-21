@@ -198,3 +198,6 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # Inherit proprietary blobs
 include vendor/xiaomi/sm8350-common/BoardConfigVendor.mk
+
+# KIC OS boot animation (prebuilt, STORED zip 1080x2400@60)
+TARGET_BOOTANIMATION := vendor/kic/bootanimation/bootanimation.zip
